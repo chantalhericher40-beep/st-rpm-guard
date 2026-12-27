@@ -1,0 +1,10 @@
+{
+    "display_name": "RPM 防封限流器 (3RPM)",
+    "loading_order": 1,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "author": "User",
+    "version": "1.0.0",
+    "homePage": ""
+}
